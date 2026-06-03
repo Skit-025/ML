@@ -1,0 +1,7 @@
+Hello, sir
+welcome to Adi's party.
+This is a new line added by adi using the append mode.
+First line
+Second line
+Third line
+Fourth line
