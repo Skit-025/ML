@@ -1,0 +1,2 @@
+Hello i am Aditya writing into this file using my python skills where this text is going to be save in the file named Adi.txt
+which will further read by another programmer
