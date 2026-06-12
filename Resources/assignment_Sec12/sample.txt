@@ -1,0 +1,2 @@
+Hello, World! This is my dictionary
+{'Adi': 19, 'ram': 20}
