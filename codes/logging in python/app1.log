@@ -1,0 +1,10 @@
+26-06-18 14:07:40-root-DEBUG-Hey! this is a debug msg
+26-06-18 14:07:40-root-INFO-This is an information
+26-06-18 14:07:40-root-WARNING-Hey! this is a warning message
+26-06-18 14:07:40-root-ERROR-This is an error message
+26-06-18 14:07:40-root-CRITICAL-System crashed! this is a critical message
+26-06-18 14:08:03-root-DEBUG-Hey! this is a debug msg
+26-06-18 14:08:03-root-INFO-This is an information
+26-06-18 14:08:03-root-WARNING-Hey! this is a warning message
+26-06-18 14:08:03-root-ERROR-This is an error message
+26-06-18 14:08:03-root-CRITICAL-System crashed! this is a critical message
