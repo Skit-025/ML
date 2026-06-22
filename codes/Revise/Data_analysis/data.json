@@ -1,0 +1,30 @@
+[
+  {
+    "id": 101,
+    "name": "Alice Johnson",
+    "department": "Engineering",
+    "salary": 85000,
+    "remote": true
+  },
+  {
+    "id": 102,
+    "name": "Bob Smith",
+    "department": "Marketing",
+    "salary": 62000,
+    "remote": false
+  },
+  {
+    "id": 103,
+    "name": "Charlie Brown",
+    "department": "Data Science",
+    "salary": 95000,
+    "remote": true
+  },
+  {
+    "id": 104,
+    "name": "Diana Prince",
+    "department": "Design",
+    "salary": 71000,
+    "remote": false
+  }
+]
