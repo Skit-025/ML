@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Marks Form</title>
+  <style>
+    body {
+      font-family: 'Georgia', serif; /* Classic serif font */
+      background: #111;              /* Dark background for high contrast */
+      color: #f5f5f5;                /* Light text */
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+    .form-container {
+      background: #222;              /* Slightly lighter than body */
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 0 15px rgba(0,255,0,0.5); /* Green glow for contrast */
+      width: 420px;
+    }
+    h1 {
+      text-align: center;
+      color: #00ff66;                /* Bright green heading */
+      margin-bottom: 25px;
+      font-family: 'Times New Roman', serif;
+    }
+    label {
+      display: block;
+      margin-top: 15px;
+      font-weight: bold;
+      color: #f5f5f5;
+    }
+    input[type="text"],
+    input[type="number"] {
+      width: 100%;
+      padding: 10px;
+      margin-top: 5px;
+      border: 2px solid #00ff66;
+      border-radius: 6px;
+      background: #333;
+      color: #f5f5f5;
+      font-size: 14px;
+    }
+    input[type="text"]:focus,
+    input[type="number"]:focus {
+      outline: none;
+      border-color: #00cc44;
+      box-shadow: 0 0 8px #00cc44;
+    }
+    input[type="submit"] {
+      margin-top: 25px;
+      width: 100%;
+      padding: 12px;
+      background: #00cc44;           /* Green button */
+      color: #fff;
+      border: none;
+      border-radius: 6px;
+      font-size: 16px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: background 0.3s ease, transform 0.2s ease;
+    }
+    input[type="submit"]:hover {
+      background: #00ff66;
+      transform: scale(1.05);        /* Slight zoom on hover */
+    }
+  </style>
+</head>
+<body>
+  <div class="form-container">
+    <h1>Student Marks Form</h1>
+    <form action="/submit" method="post">
+      <label for="name">Name:</label>
+      <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+
+      <label for="roll">Roll Number:</label>
+      <input type="text" id="roll" name="roll" placeholder="Enter roll number" required>
+
+      <label for="cpp">C++ Marks:</label>
+      <input type="number" id="cpp" name="cpp" step="0.01" placeholder="Enter marks" required>
+
+      <label for="python">Python Marks:</label>
+      <input type="number" id="python" name="python" step="0.01" placeholder="Enter marks" required>
+
+      <label for="es">ES Marks:</label>
+      <input type="number" id="es" name="es" step="0.01" placeholder="Enter marks" required>
+
+      <label for="math">Math Marks:</label>
+      <input type="number" id="math" name="math" step="0.01" placeholder="Enter marks" required>
+
+      <input type="submit" value="Submit">
+    </form>
+  </div>
+</body>
+</html>
