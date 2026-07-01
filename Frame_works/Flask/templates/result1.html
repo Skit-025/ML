@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <center>
+    <h1>BASED OF YOUR PERFORMANCE YOR RESULT IS SHOWN BELOW:</h1>
+    <table border="4" style="border-color: maroon; width: 300px; height: 200px;">
+        {# THIS IS MY HTML TABLE#}
+        <tr>
+            <th>Score</th>
+            <th>Status</th>
+        </tr>
+        <tr>
+            <td align="center">{{result[0]}}</td>
+                <td align="center",valign='middle'>
+      {% if result[1] == "PASSED" %}
+        <span style="color:green;">{{ result[1] }}</span>
+      {% else %}
+        <span style="color:red;">{{ result[1] }}</span>
+      {% endif %}
+    </td>
+        </tr>
+        </table>
+</center>
+</body>
+</html>
