@@ -1,1 +1,3 @@
 codes/requirements.txt
+*.pyc
+*.pdf
