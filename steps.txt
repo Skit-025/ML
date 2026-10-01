@@ -1,0 +1,6 @@
+1.Collect the dataset that has already gone through EDA
+2.Read the data in the dataset
+3.Break into dependent and independent feature
+4.split into train and test using model_selection form the sklearn train_test_split
+5.Standardize the data 
+6.Train the model
